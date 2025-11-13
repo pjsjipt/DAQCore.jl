@@ -59,23 +59,23 @@ function devtype end
 devtype(dev::AbstractDevice) = string(typeof(dev))
 
 
-
-include("utils.jl")
-include("daq.jl")
-include("circbuffer.jl")
-include("config.jl")
-include("channels.jl")
-include("sampling.jl")
-include("measdata.jl")
-include("deviceset.jl")
-include("daqtask.jl")
-include("points.jl")
-include("outputdev.jl")
-include("outputdevset.jl")
-include("plan.jl")
-include("experimentsetup.jl")
-include("testdaqdev.jl")
-include("testoutputdev.jl")
+include("samplebuf.jl")
+#include("utils.jl")
+#include("daq.jl")
+#include("circbuffer.jl")
+#include("config.jl")
+#include("channels.jl")
+#include("sampling.jl")
+#include("measdata.jl")
+#include("deviceset.jl")
+#include("daqtask.jl")
+#include("points.jl")
+#include("outputdev.jl")
+#include("outputdevset.jl")
+#include("plan.jl")
+#include("experimentsetup.jl")
+#include("testdaqdev.jl")
+#include("testoutputdev.jl")
 
 
 "Empty generic function for filter application"
@@ -84,9 +84,9 @@ function daqfilter end
 "Empty generic function for filter application"
 function daqfilter! end
 
-devtype(filt::AbstractDaqFilter) = "Filter"
+#devtype(filt::AbstractDaqFilter) = "Filter"
 
-(filt::AbstractDaqFilter)(x::AbstractMeasData) = daqfilter(filt, x)
-(filt::AbstractDaqFilter)(x::AbstractMeasData, y) = daqfilter!(filt, x, y)
+#(filt::AbstractDaqFilter)(x::AbstractMeasData) = daqfilter(filt, x)
+#(filt::AbstractDaqFilter)(x::AbstractMeasData, y) = daqfilter!(filt, x, y)
 
 end

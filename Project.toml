@@ -1,13 +1,19 @@
 name = "DAQCore"
 uuid = "7b03aed3-9854-4651-ba28-76b88bef8818"
-authors = ["Paulo Jabardo <pjabardo@ipt.br> and contributors"]
 version = "0.1.0"
+authors = ["Paulo Jabardo <pjabardo@ipt.br> and contributors"]
 
 [deps]
 DataStructures = "864edb3b-99cc-5e75-8d2d-829cb0a9cfe8"
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+IntervalSets = "8197267c-284f-5f27-9208-e0e47529a953"
+SampledSignals = "bd7594eb-a658-542f-9e75-4c4d8908c167"
+Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
 
 [compat]
+IntervalSets = "0.7.12"
+SampledSignals = "2.1.4"
+Unitful = "1.25.1"
 julia = "1"
 
 [extras]
